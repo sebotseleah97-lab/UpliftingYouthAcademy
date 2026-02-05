@@ -17,8 +17,14 @@ public class UpliftingYouthAcademyModel : PageModel
     [BindProperty] public string PositionB { get; set; }
     [BindProperty] public string PositionC { get; set; }
     [BindProperty] public string DeclarationName { get; set; }
+
     public string SuccessMessage { get; set; }
 
     public void OnGet() { }
-    public void OnPost() { SuccessMessage = "Application submitted successfully!"; }
+
+    public void OnPost()
+    {
+        // Optional: save to database or upload certificate
+        SuccessMessage = "Application submitted successfully!";
+    }
 }

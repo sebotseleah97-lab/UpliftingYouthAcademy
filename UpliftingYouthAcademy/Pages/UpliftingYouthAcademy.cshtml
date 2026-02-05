@@ -4,51 +4,11 @@
     ViewData["Title"] = "Uplifting Youth Academy Form";
 }
 
-<style>
-    body {
-        background-color: #f5f0ff;
-    }
+<div class="form-container text-center">
 
-    .form-container {
-        max-width: 800px;
-        margin: 30px auto;
-        background: white;
-        padding: 25px;
-        border-radius: 10px;
-        box-shadow: 0 0 10px rgba(128, 0, 128, 0.2);
-    }
+    <!-- Logo at the top -->
+    <img src="~/images/logo.png" alt="Uplifting Youth Academy Logo" class="logo" />
 
-    h2, h4 {
-        color: purple;
-        text-align: center;
-    }
-
-    label {
-        font-weight: bold;
-    }
-
-    .btn-purple {
-        background-color: purple;
-        color: white;
-        border: none;
-        padding: 10px 20px;
-        border-radius: 5px;
-    }
-
-        .btn-purple:hover {
-            background-color: #5e0a8e;
-        }
-
-    input[type=text], input[type=email], input[type=date], textarea {
-        width: 100%;
-        padding: 8px;
-        margin: 5px 0 15px 0;
-        border: 1px solid #ccc;
-        border-radius: 5px;
-    }
-</style>
-
-<div class="form-container">
     <h2>UPLIFTING YOUTH ACADEMY</h2>
     <h4>(<b>UPLIFTING YOUTH ACADEMY</b> FORM OF APPLICATION)</h4>
     <h4>(PERSONAL PARTICULARS)</h4>
@@ -110,7 +70,7 @@
 
         @if (Model.SuccessMessage != null)
         {
-            <p style="color:green; margin-top:15px;">@Model.SuccessMessage</p>
+            <p class="success-message">@Model.SuccessMessage</p>
         }
 
     </form>

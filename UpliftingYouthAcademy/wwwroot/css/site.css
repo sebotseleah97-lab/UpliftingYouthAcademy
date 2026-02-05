@@ -1,31 +1,122 @@
-html {
-  font-size: 14px;
-}
-
-@media (min-width: 768px) {
-  html {
-    font-size: 16px;
-  }
-}
-
-.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
-  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
-}
-
-html {
-  position: relative;
-  min-height: 100%;
-}
-
+/* =======================================
+   Global Styles
+======================================= */
 body {
-  margin-bottom: 60px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f0ff; /* Light purple background */
+    margin: 0;
+    padding: 0;
 }
 
-.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
-  color: var(--bs-secondary-color);
-  text-align: end;
+/* =======================================
+   Container / Form
+======================================= */
+.form-container {
+    max-width: 800px;
+    margin: 30px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(128, 0, 128, 0.2);
 }
 
-.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
-  text-align: start;
+h2, h4 {
+    color: purple;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+}
+
+input[type=text],
+input[type=email],
+input[type=date],
+input[type=file],
+textarea {
+    width: 100%;
+    padding: 8px 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+/* =======================================
+   Buttons
+======================================= */
+.btn-purple {
+    background-color: purple;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+    .btn-purple:hover {
+        background-color: #5e0a8e;
+    }
+
+/* =======================================
+   Logo
+======================================= */
+.logo {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+
+/* =======================================
+   Navbar
+======================================= */
+.navbar {
+    background-color: purple;
+}
+
+.navbar-brand,
+.nav-link {
+    color: white !important;
+    font-weight: bold;
+}
+
+    .nav-link:hover {
+        text-decoration: underline;
+    }
+
+/* =======================================
+   Footer
+======================================= */
+footer {
+    background-color: #eee6ff;
+    padding: 10px 0;
+    text-align: center;
+    font-size: 14px;
+    color: #333;
+    margin-top: 40px;
+}
+
+/* =======================================
+   Declaration Input
+======================================= */
+.declaration-input {
+    width: 300px;
+    display: inline-block;
+    padding: 5px 8px;
+    border-bottom: 2px solid #000;
+    border-radius: 0;
+}
+
+/* =======================================
+   Success Message
+======================================= */
+.success-message {
+    color: green;
+    font-weight: bold;
+    margin-top: 15px;
 }
