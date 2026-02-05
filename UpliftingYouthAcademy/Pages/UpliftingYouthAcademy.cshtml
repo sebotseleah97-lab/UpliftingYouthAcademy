@@ -1,0 +1,117 @@
+﻿@page
+@model UpliftingYouthAcademyModel
+@{
+    ViewData["Title"] = "Uplifting Youth Academy Form";
+}
+
+<style>
+    body {
+        background-color: #f5f0ff;
+    }
+
+    .form-container {
+        max-width: 800px;
+        margin: 30px auto;
+        background: white;
+        padding: 25px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(128, 0, 128, 0.2);
+    }
+
+    h2, h4 {
+        color: purple;
+        text-align: center;
+    }
+
+    label {
+        font-weight: bold;
+    }
+
+    .btn-purple {
+        background-color: purple;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 5px;
+    }
+
+        .btn-purple:hover {
+            background-color: #5e0a8e;
+        }
+
+    input[type=text], input[type=email], input[type=date], textarea {
+        width: 100%;
+        padding: 8px;
+        margin: 5px 0 15px 0;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+    }
+</style>
+
+<div class="form-container">
+    <h2>UPLIFTING YOUTH ACADEMY</h2>
+    <h4>(<b>UPLIFTING YOUTH ACADEMY</b> FORM OF APPLICATION)</h4>
+    <h4>(PERSONAL PARTICULARS)</h4>
+
+    <form method="post" enctype="multipart/form-data">
+
+        <!-- Personal Details -->
+        <label>Name of Candidate</label>
+        <input asp-for="CandidateName" type="text" placeholder="Candidate Name" />
+
+        <label>Guardian's Name</label>
+        <input asp-for="GuardianName" type="text" placeholder="Guardian Name" />
+
+        <label>Home Language</label>
+        <input asp-for="HomeLanguage" type="text" placeholder="Home Language" />
+
+        <label>Permanent Address</label>
+        <textarea asp-for="Address" placeholder="Permanent Address"></textarea>
+
+        <label>Contact Number</label>
+        <input asp-for="Contact" type="text" placeholder="Contact Number" />
+
+        <label>Email Address</label>
+        <input asp-for="Email" type="email" placeholder="Email Address" />
+
+        <label>Date of Birth</label>
+        <input asp-for="DateOfBirth" type="date" />
+
+        <label>Please Attach Certificate</label>
+        <input asp-for="Certificate" type="file" />
+
+        <hr />
+
+        <!-- Football particulars -->
+        <h4>Football Particulars</h4>
+
+        <label>Position A</label>
+        <input asp-for="PositionA" type="text" placeholder="Position A" />
+
+        <label>Position B</label>
+        <input asp-for="PositionB" type="text" placeholder="Position B" />
+
+        <label>Position C</label>
+        <input asp-for="PositionC" type="text" placeholder="Position C" />
+
+        <hr />
+
+        <!-- Declaration -->
+        <h4>Declaration</h4>
+        <p>
+            I
+            <input asp-for="DeclarationName" type="text" placeholder="Parent / Guardian Name"
+                   style="width:300px; display:inline-block;" />
+            (Parent/Guardian) hereby certify that the above information is authentic and true to the best of my knowledge.
+            In case any information is not found to be true, my ward will be disqualified.
+        </p>
+
+        <button type="submit" class="btn-purple">Submit Application</button>
+
+        @if (Model.SuccessMessage != null)
+        {
+            <p style="color:green; margin-top:15px;">@Model.SuccessMessage</p>
+        }
+
+    </form>
+</div>
